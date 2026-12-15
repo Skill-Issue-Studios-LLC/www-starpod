@@ -29,12 +29,7 @@ export default defineConfig({
     }
   }),
   site: 'https://whiskey.fm',
-  integrations: [
-    starpod(starpodConfig, {
-      database: true,
-      customCss: ['./src/styles/custom.css']
-    })
-  ],
+  integrations: [starpod(starpodConfig)],
   // These were specific redirects we needed for our podcast, if you do not have any routes to redirect, you can safely remove this.
   redirects: {
     '/hot-takes-tan-stack-and-open-source-with-tanner-linsley':

@@ -2,14 +2,14 @@ import 'dotenv/config';
 
 import { sql } from 'drizzle-orm';
 
-import { createDb } from 'starpod/db';
+import { createDb } from '@starpod/turso/db';
 import {
   Episode,
   HostOrGuest,
   Person,
   Sponsor,
   SponsorForEpisode
-} from 'starpod/db/schema';
+} from '@starpod/turso/schema';
 import { getAllEpisodes } from 'starpod/src/lib/rss';
 
 import starpodConfig from '../starpod.config';
@@ -75,7 +75,8 @@ async function seed() {
       for (let sponsor of sponsorsPerEpisode[episode.episodeSlug]) {
         sponsorsForEpisodesToInsert.push({
           episodeSlug: episode.episodeSlug,
-          sponsorId: sponsor.id
+          sponsorId: sponsor.id,
+          url: sponsor.url ?? null
         });
       }
     }
@@ -89,7 +90,10 @@ async function seed() {
   await db
     .insert(SponsorForEpisode)
     .values(sponsorsForEpisodesToInsert)
-    .onConflictDoNothing();
+    .onConflictDoUpdate({
+      target: [SponsorForEpisode.episodeSlug, SponsorForEpisode.sponsorId],
+      set: { url: sql`excluded.url` }
+    });
 
   console.log('Seed complete!');
 }

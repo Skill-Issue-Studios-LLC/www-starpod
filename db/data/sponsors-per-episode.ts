@@ -1,6 +1,23 @@
 export default {
+  // 258
+  'the-future-called-its-using-css2': [
+    { id: 'mailtrap', url: 'https://l.rw.rw/whiskey_web_and_whatnot_4' }
+  ],
+  // 257
+  'local-engineer-runs-out-of-tokens-discovers-programming': [
+    { id: 'mailtrap', url: 'https://l.rw.rw/whiskey_web_and_whatnot_3' }
+  ],
+  // 256
+  'from-christmas-gifts-to-global-glassware-denver-cramer-on-design-distilling-and-ditching-ads':
+    [{ id: 'mailtrap', url: 'https://l.rw.rw/whiskey_web_and_whatnot_2' }],
+  // 255
+  'meta-harnesses-medical-midjourney-and-why-specialists-are-cooked': [
+    { id: 'mailtrap', url: 'https://l.rw.rw/whiskey_web_and_whatnot_1' }
+  ],
   // 252
-  // '': [{ id: 'gitkraken' }],
+  'openclaw-dark-factories-and-why-you-should-stop-cussing-at-your-agents': [
+    { id: 'gitkraken' }
+  ],
   // 251
   'guppy-pimps-tripp-pants-and-debugging-ie5': [{ id: 'gitkraken' }],
   // 248
@@ -75,4 +92,4 @@ export default {
   ],
   // 183
   'is-this-the-end-of-tech-conferences-w-dax-raad': [{ id: 'norlan' }]
-} as { [key: string]: Array<{ id: string }> };
+} as { [key: string]: Array<{ id: string; url?: string }> };
