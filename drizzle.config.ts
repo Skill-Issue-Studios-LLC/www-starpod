@@ -1,7 +1,15 @@
 import { defineConfig } from 'drizzle-kit';
 
 export default defineConfig({
-  schema: './node_modules/starpod/src/db/schema.ts',
+  schema: './node_modules/@starpod/turso/src/schema.ts',
+  // Keeps `db:push` from offering to drop tables that aren't Starpod's.
+  tablesFilter: [
+    'Episode',
+    'Person',
+    'HostOrGuest',
+    'Sponsor',
+    'SponsorForEpisode'
+  ],
   out: './drizzle',
   dialect: 'turso',
   dbCredentials: {

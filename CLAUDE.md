@@ -34,23 +34,25 @@ content, pages, and overrides.
 
 ### The starpod integration
 
-`astro.config.mjs` registers `starpod(starpodConfig, options)`. The
-integration injects all core routes (home, `[episode]`, about, contact, 404,
-llms.txt, openapi.json, markdown twins, JSON API) and brings its own Preact,
-sitemap, Tailwind, and font setup. Options used here:
+`astro.config.mjs` registers `starpod(starpodConfig)`; every option lives in
+`starpod.config.ts`. The integration injects all core routes (home,
+`[episode]`, about, contact, 404, llms.txt, openapi.json, markdown twins, JSON
+API) and brings its own Preact, sitemap, Tailwind, and font setup. Options used
+here:
 
-- `database: true` — per-episode guests/sponsors from Turso via Drizzle.
-- `components` — replaces built-in components; this site overrides `InfoCard`
-  (`src/components/InfoCard.astro`) to add Collections/Store/Sponsor nav
-  links. Other overridable components: Dots, EpisodeList, Hosts,
-  LargePlatforms, NotFoundContent, Platforms, ShowArtwork.
+- `cast: tursoCast()` — per-episode guests/sponsors from Turso via Drizzle,
+  from the `@starpod/turso` package. If the database can't be read, the build
+  only warns and the site ships without guests and sponsors.
+- `links` — the Collections/Store/Sponsor nav links.
 - `customCss` — `src/styles/custom.css` loads after the package styles.
 
 Package internals are importable as `starpod/src/*` (mapped in
 `tsconfig.json` to `./node_modules/starpod/src/*`, and aliased the same way in
 `vitest.config.ts`). Stable exports: `starpod`, `starpod/config`,
-`starpod/content`, `starpod/db`, `starpod/db/schema`, `starpod/layout`,
-`starpod/components/AdPackageCard`, `starpod/rss`.
+`starpod/content`, `starpod/cast`, `starpod/layout`,
+`starpod/components/PageHeader`, `starpod/components/AdPackageCard`,
+`starpod/rss`; and `@starpod/turso`, `@starpod/turso/db`,
+`@starpod/turso/schema`.
 
 Outside Astro (tsx scripts, tests) the `virtual:starpod/config` module doesn't
 exist, so standalone code passes the config explicitly, e.g.
@@ -76,7 +78,9 @@ exist, so standalone code passes the config explicitly, e.g.
   package (and sponsor page) resolves by filename via root-absolute globs.
 - `db/` — seed script and static guest/sponsor data; the schema lives in the
   package (`drizzle.config.ts` points at
-  `node_modules/starpod/src/db/schema.ts`).
+  `node_modules/@starpod/turso/src/schema.ts`). An entry in
+  `db/data/sponsors-per-episode.ts` may carry a `url`, used on that episode
+  instead of the sponsor's own. Run `pnpm db:seed` after changing the data.
 - `scripts/` — ATProto/standard.site publishing (`publish-atproto-episodes`,
   `create-publication`, `set-publication-icon`, shared helpers in
   `standard-site.ts`) and `analyze-transcripts.ts` for collection keyword

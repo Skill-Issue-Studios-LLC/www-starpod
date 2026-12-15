@@ -10,18 +10,17 @@ agent-friendly endpoints (llms.txt, markdown twins of every page, an
 OpenAPI-documented JSON API). This repo adds everything whiskey.fm-specific
 on top:
 
-- `starpod.config.ts` — show metadata (hosts, platforms, RSS feed)
+- `starpod.config.ts` — show metadata (hosts, platforms, RSS feed) and every
+  integration option (`cast`, `customCss`, nav `links`)
 - `src/pages/sponsor.astro` — sponsorship pitch with Polar checkout
   (`src/pages/api/checkout.ts`, local `AdPackageCard` variant)
 - `src/pages/collections/` — curated episode collections
 - `src/content/transcripts/` — markdown episode transcripts
 - `src/img/` — host, guest, and sponsor images the package resolves by
   filename
-- `db/` — guest and sponsor seed data for Turso (the schema ships with the
-  package)
+- `db/` — guest and sponsor seed data for Turso (the schema ships with
+  `@starpod/turso`)
 - `scripts/` — ATProto / standard.site episode publishing
-- Component overrides and extra styles wired through the integration's
-  `components` and `customCss` options in `astro.config.mjs`
 
 ## Development
 

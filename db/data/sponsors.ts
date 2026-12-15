@@ -24,6 +24,12 @@ export default [
     url: 'https://gitkraken.com/whiskeyfm?utm_source=whiskey.fm&utm_medium=podcast'
   },
   {
+    id: 'mailtrap',
+    name: 'Mailtrap',
+    img: 'mailtrap.svg',
+    url: 'https://mailtrap.io/'
+  },
+  {
     id: 'norlan',
     name: 'Norlan',
     img: 'norlan.svg',
