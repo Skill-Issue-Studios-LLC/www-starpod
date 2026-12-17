@@ -3,7 +3,53 @@ import people from './people';
 type PersonId = (typeof people)[number]['id'];
 
 export default {
+  // 250
+  'silly-software-sugar-snap-peas-and-coding-in-gen-z-slang-w-christina-martinez':
+    [{ id: 'robbiethewagner' }, { id: 'argyleink' }, { id: '_christinacodes' }],
+  // 248
+  'dark-factories-polymorphic-ui-and-why-developers-still-matter': [
+    { id: 'robbiethewagner' },
+    { id: 'argyleink' },
+    { id: 'jlengstorf' },
+    { id: 'kentcdodds' },
+    { id: 'tannerlinsley' },
+    { id: 'francescociull4' }
+  ],
+  // 247
+  'proxies-petty-pranks-and-ramon-the-420-iq-gorilla-w-ken-wheeler': [
+    { id: 'robbiethewagner' },
+    { id: 'argyleink' },
+    { id: 'ken_wheeler' }
+  ],
+  // 246
+  'ai-harnesses-framework-wars-and-why-beards-beat-mustaches': [
+    { id: 'robbiethewagner' },
+    { id: 'argyleink' },
+    { id: 'nnennahacks' },
+    { id: 'rasmic' },
+    { id: 'ryanvogel' }
+  ],
+  // 245
+  'from-cobol-to-claude-live-coding-ai-agents-and-the-death-of-typing-w-typecraft':
+    [{ id: 'robbiethewagner' }, { id: 'argyleink' }, { id: 'typecraft_dev' }],
+  // 244
+  'react-foundation-ai-agents-and-the-future-of-frameworks-w-seth-webster': [
+    { id: 'robbiethewagner' },
+    { id: 'argyleink' },
+    { id: 'sethwebster' }
+  ],
+  // 243
+  'keyframes-cash-and-codepen-w-shaw': [
+    { id: 'robbiethewagner' },
+    { id: 'argyleink' },
+    { id: 'shshaw' }
+  ],
   // 241
+  'axios-is-out-fetchium-is-in-presented-by-warp': [
+    { id: 'robbiethewagner' },
+    { id: 'argyleink' },
+    { id: 'maevyn.codes' }
+  ],
   // 240
   'ai-cowgorithm-disrupts-the-herd-presented-by-warp': [
     { id: 'robbiethewagner' },
@@ -144,6 +190,12 @@ export default {
   ],
   // 215
   // TODO
+  // 215
+  'rust-is-overrated-w-naman-goel': [
+    { id: 'robbiethewagner' },
+    { id: 'argyleink' },
+    { id: 'namangoel' }
+  ],
   // 214
   'npm-worms-rubygems-coups-trust-issues-in-open-source': [
     { id: 'robbiethewagner' },
@@ -661,17 +713,683 @@ export default {
       { id: 'robbiethewagner' },
       { id: 'chuckcarpenter' },
       { id: 'theclarksell' }
-    ]
+    ],
   // 124
+  'monthly-malarkey-cat-pee-problems-french-cuisine-and-halloween-costume-plans':
+    [{ id: 'robbiethewagner' }, { id: 'chuckcarpenter' }],
   // 123
+  'hot-takes-web-technologies-and-learning-to-code-with-ken-wheeler': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' },
+    { id: 'ken_wheeler' }
+  ],
   // 122
+  'open-source-payload-and-sim-racing-with-james-mikrut': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' },
+    { id: 'jamesmikrut' }
+  ],
   // 121
+  'tech-stacks-building-apps-and-gaming-nostalgia-with-david-cramer': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' },
+    { id: 'zeeg' }
+  ],
   // 120
+  'throwback-frameworks-tailwind-fandom-and-css-with-jhey-tompkins': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' },
+    { id: 'jh3yy' }
+  ],
   // 119
+  'cracking-the-podcasting-code-with-andrew-lisowski-and-justin-bennett': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' },
+    { id: 'hipstersmoothie' },
+    { id: 'zephraph' }
+  ],
   // 118
+  'leveraging-css-web-design-and-gaming-ui-with-adam-argyle': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' },
+    { id: 'argyleink', host: false }
+  ],
   // 117
+  'learning-angular-leadership-opportunities-and-google-culture-with-sarah-drasner':
+    [{ id: 'robbiethewagner' }, { id: 'chuckcarpenter' }, { id: 'sarah_edo' }],
   // 116
+  'engineering-management-vs-individual-contributor-travel-and-inflation-with-taylor-poindexter':
+    [
+      { id: 'robbiethewagner' },
+      { id: 'chuckcarpenter' },
+      { id: 'engineering_bae' }
+    ],
   // 115
+  'tech-talk-social-media-use-and-netflix-with-the-primeagen': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' },
+    { id: 'theprimeagen' }
+  ],
   // 114
+  'privacy-cyber-crime-stories-and-tech-with-jack-rhysider': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' },
+    { id: 'jackrhysider' }
+  ],
   // 113
+  'self-taught-engineering-boot-camps-and-veganism-with-welch-canavan': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' },
+    { id: 'welchcanavan' }
+  ],
+  // 112
+  'the-framework-wars-certifications-and-cincinnati-chili-with-dr-kate-holterhoff':
+    [
+      { id: 'robbiethewagner' },
+      { id: 'chuckcarpenter' },
+      { id: 'kateholterhoff' }
+    ],
+  // 111
+  'adaptability-htmx-and-divops-with-jonathan-creamer': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' },
+    { id: 'jcreamer898' }
+  ],
+  // 110
+  'sst-aws-and-ember-with-dax-raad': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' },
+    { id: 'thdxr' }
+  ],
+  // 109
+  'hot-takes-ember-data-and-open-source-with-chris-thoburn-runspired': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' },
+    { id: 'runspired' }
+  ],
+  // 108
+  'vite-debugging-and-pnpm-with-ed-faulkner': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' },
+    { id: 'eaf4' }
+  ],
+  // 107
+  'polaris-vite-and-exploring-the-future-of-ember-with-jared-galanis-and-preston-sego':
+    [
+      { id: 'robbiethewagner' },
+      { id: 'chuckcarpenter' },
+      { id: 'jaredgalanis' },
+      { id: 'nullvoxpopuli' }
+    ],
+  // 106
+  'tech-topics-traditional-jobs-and-grinding-at-work-with-jason-lengstorf': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' },
+    { id: 'jlengstorf' }
+  ],
+  // 105
+  'hot-takes-react-and-webassembly-with-jack-herrington': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' },
+    { id: 'jherr' }
+  ],
+  // 104
+  'hot-takes-developer-relations-and-ai-with-rizel-scarlett': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' },
+    { id: 'blackgirlbytes' }
+  ],
+  // 103
+  'tech-talk-typescript-and-empowering-engineers-with-shaundai-person': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' },
+    { id: 'shaundai' }
+  ],
+  // 102
+  'typescript-react-and-api-issues-with-matt-pocock': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' },
+    { id: 'mattpocockuk' }
+  ],
+  // Bonus
+  'frontend-feud-css-pod-vs-whiskey-web-and-whatnot': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' },
+    { id: 'una' },
+    { id: 'argyleink', host: false }
+  ],
+  // 101
+  'tech-interviews-contract-to-hire-and-authenticity-with-taylor-desseyn': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' },
+    { id: 'tdesseyn' }
+  ],
+  // 100
+  'whiskey-web-and-whatnot-100th-episode-round-table-with-chris-coyier-scott-tolinski-tracy-lee-and-wes-bos':
+    [
+      { id: 'robbiethewagner' },
+      { id: 'chuckcarpenter' },
+      { id: 'chriscoyier' },
+      { id: 'stolinski' },
+      { id: 'ladyleet' },
+      { id: 'wesbos' }
+    ],
+  // 99
+  'opensauced-developer-advocacy-and-ai-with-brian-douglas': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' },
+    { id: 'bdougieyo' }
+  ],
+  // 98
+  'tech-careers-hot-takes-and-wix-with-emmy-cao-and-yoav-abrahami': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' },
+    { id: 'emmycacao' },
+    { id: 'yoavabrahami' }
+  ],
+  // 97
+  'hot-takes-remix-and-nextjs-with-chance-strickland': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' },
+    { id: 'chancethedev' }
+  ],
+  // 96
+  'web-browsers-level-up-tutorials-and-sentry-with-scott-tolinski': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' },
+    { id: 'stolinski' }
+  ],
+  // 95
+  'nextjs-vercel-and-subscription-models': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' }
+  ],
+  // 94
+  'codepen-web-animation-and-the-future-of-arvr-with-stephen-shaw': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' },
+    { id: 'shshaw' }
+  ],
+  // 93
+  'building-zed-a-code-editor-for-performance-and-collaboration-with-nathan-sobo':
+    [{ id: 'robbiethewagner' }, { id: 'chuckcarpenter' }, { id: 'nathansobo' }],
+  // 92
+  'hot-takes-bun-and-zig-with-jarred-sumner': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' },
+    { id: 'jarredsumner' }
+  ],
+  // 91
+  'native-inputs-blockchain-and-bluesky': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' }
+  ],
+  // 90
+  'html-shadowbanning-and-open-source-buyouts': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' }
+  ],
+  // 89
+  'hot-takes-tanstack-and-open-source-with-tanner-linsley': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' },
+    { id: 'tannerlinsley' }
+  ],
+  // 88
+  'confluent-kafka-and-developer-advocacy-with-lucia-cerchie': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' },
+    { id: 'cerchielucia' }
+  ],
+  // 87
+  'twitter-open-source-algorithm-home-labs-and-chat-gpt-vs-bard': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' }
+  ],
+  // 86
+  'tech-layoffs-the-economy-and-remote-work': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' }
+  ],
+  // 85
+  'exploring-open-source-and-solidjs-with-ryan-carniato': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' },
+    { id: 'ryancarniato' }
+  ],
+  // 84
+  'the-benefits-of-networking-tech-conferences-and-disney-world': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' }
+  ],
+  // 83
+  'pnpm-algorithms-and-angular': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' }
+  ],
+  // 82
+  'balancing-legacy-code-content-creation-and-career-growth-with-the-primeagen':
+    [
+      { id: 'robbiethewagner' },
+      { id: 'chuckcarpenter' },
+      { id: 'theprimeagen' }
+    ],
+  // 81
+  'prioritizing-the-team-over-the-tool-with-jason-lengstorf': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' },
+    { id: 'jlengstorf' }
+  ],
+  // 80
+  'astro-20-island-architecture-and-react-with-fred-k-schott': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' },
+    { id: 'fredkschott' }
+  ],
+  // 79
+  'features-of-astro-20-challenge-of-material-ui-and-cleanse-diets': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' }
+  ],
+  // 78
+  'tailwind-twitter-wars-and-the-state-of-js': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' }
+  ],
+  // 77
+  'css-trig-cypress-and-software-testing-alternatives': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' }
+  ],
+  // 76
+  'sql-vs-nosql-web-technologies-and-holiday-recap': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' }
+  ],
+  // 75
+  'the-case-for-adopting-typescript-with-josh-goldberg': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' },
+    { id: 'joshuakgoldberg' }
+  ],
+  // 74
+  'bringing-designers-and-developers-together-with-pablo-ruiz-múzquiz': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' },
+    { id: 'diacritica' }
+  ],
+  // 73
+  'advent-of-whiskey-holiday-treats-final-holiday-trivia-and-quantum-computing':
+    [{ id: 'robbiethewagner' }, { id: 'chuckcarpenter' }],
+  // 72
+  'advent-of-whiskey-holiday-trivia-continued-and-web-developer-tools': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' }
+  ],
+  // 71
+  'advent-of-whiskey-more-holiday-trivia-and-tech-interviews': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' }
+  ],
+  // 70
+  'advent-of-whiskey-holiday-trivia-food-history-and-yaml': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' }
+  ],
+  // 69
+  'advent-of-whiskey-framework-predictions-voting-for-www-on-state-of-js-and-football':
+    [{ id: 'robbiethewagner' }, { id: 'chuckcarpenter' }],
+  // 68
+  'advent-of-whiskey-testing-the-hype-of-chatgpt-gitlab-and-holiday-trivia': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' }
+  ],
+  // 67
+  'advent-of-whiskey-more-on-state-of-js-tv-shows-and-holiday-traditions': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' }
+  ],
+  // 66
+  'advent-of-whiskey-state-of-js-chatgpt-and-browser-apis': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' }
+  ],
+  // 65
+  'advent-of-whiskey-state-of-js-and-microsofts-legacy': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' }
+  ],
+  // 64
+  'advent-of-whiskey-coding-advent-calendars-and-the-strangest-ai-projects': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' }
+  ],
+  // 63
+  'supabase-logflare-and-offroading-with-chase-granberry': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' },
+    { id: 'chasers' }
+  ],
+  // 62
+  'javascript-games-wtf-js-and-a-visit-to-phoenix': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' }
+  ],
+  // 61
+  'debating-react-fonts-and-fatherhood-with-josh-collinsworth': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' },
+    { id: 'joshcollinsworth' }
+  ],
+  // 60
+  'framework-debates-tech-layoffs-and-starlink': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' }
+  ],
+  // 59
+  'a11y-hour-with-amber-hinds': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' },
+    { id: 'heyamberhinds' }
+  ],
+  // 58
+  'funding-open-source-projects-leaving-homebrew-and-launching-tea-with-max-howell':
+    [{ id: 'robbiethewagner' }, { id: 'chuckcarpenter' }, { id: 'mxcl' }],
+  // 57
+  'multi-page-apps-prefetch-vs-preload-and-web-nostalgia': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' }
+  ],
+  // 56
+  'tailwind-css-headless-ui-and-powerlifting-with-adam-wathan': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' },
+    { id: 'adamwathan' }
+  ],
+  // 55
+  'native-apps-progressive-web-apps-and-media-monopolies': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' }
+  ],
+  // 54
+  'solidjs-the-framework-creating-a-buzz-with-dan-jutan': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' },
+    { id: 'jutanium' }
+  ],
+  // 53
+  'embracing-new-tech-javascript-and-the-w3wc-nft-launch': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' }
+  ],
+  // 52
+  'balancing-engineering-management-side-hustles-and-porsches-with-kelly-vaughn':
+    [{ id: 'robbiethewagner' }, { id: 'chuckcarpenter' }, { id: 'kvlly' }],
+  // 51
+  'a11y-hour-with-crystal-preston-watson': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' },
+    { id: 'scopicengineer' }
+  ],
+  // 50
+  'the-release-of-nuxt-3-with-daniel-roe': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' },
+    { id: 'danielcroe' }
+  ],
+  // 49
+  'html-accessibility-package-managers-and-the-whiskey-web-and-whatnot-nft': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' }
+  ],
+  // 48
+  'tech-rants-supporting-open-source-and-great-tv-shows': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' }
+  ],
+  // 47
+  'web-frameworks-the-launch-of-astro-10-and-national-parks-with-nate-moore': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' },
+    { id: 'n_moore' }
+  ],
+  // 46
+  'a11y-hour-with-mark-steadman': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' },
+    { id: 'steady5063' }
+  ],
+  // 45
+  'conventional-commits-vs-release-it-and-chatting-about-the-changelog': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' }
+  ],
+  // 44
+  'emerging-tech-a-resource-renaissance-and-embracing-ember-with-preston-sego':
+    [
+      { id: 'robbiethewagner' },
+      { id: 'chuckcarpenter' },
+      { id: 'nullvoxpopuli' }
+    ],
+  // 43
+  'a11y-hour-with-eric-bailey': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' },
+    { id: 'ericwbailey' }
+  ],
+  // 42
+  'developing-orbit-and-the-future-of-cross-framework-solutions-with-dan-gebhardt':
+    [{ id: 'robbiethewagner' }, { id: 'chuckcarpenter' }, { id: 'dgeb' }],
+  // 41
+  'matt-johnson-when-web3-is-worth-it-and-learning-to-lead': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' },
+    { id: 'mattjohnson' }
+  ],
+  // 40
+  'polaris-starbeam-and-the-future-of-ember-with-godfrey-chan': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' },
+    { id: 'chancancode' }
+  ],
+  // 39
+  'reacting-to-react-wwdc22-and-bunsh': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' }
+  ],
+  // 38
+  'a-battle-of-two-worlds-and-mentorship-above-milestones-with-cory-brown': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' },
+    { id: 'uniqname' }
+  ],
+  // 37
+  'a-framework-for-ember-typescript-with-james-c-davis': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' },
+    { id: 'jamscdavis' }
+  ],
+  // 36
+  'mystery-makers-monday-testing-and-graphql': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' }
+  ],
+  // 35
+  'leading-from-the-top-creating-a-community-and-balancing-it-all-with-tracy-lee':
+    [{ id: 'robbiethewagner' }, { id: 'chuckcarpenter' }, { id: 'ladyleet' }],
+  // 34
+  'bringing-types-to-ember-with-chris-krycho': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' },
+    { id: 'chriskrycho' }
+  ],
+  // 33
+  'are-monorepos-and-nfts-worth-it': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' }
+  ],
+  // 32
+  'getting-lost-in-git-and-goodbye-tsc': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' }
+  ],
+  // 31
+  'developing-as-a-developer-appreciating-workers-and-navigating-framework-wars-with-chris-garrett':
+    [{ id: 'robbiethewagner' }, { id: 'chuckcarpenter' }, { id: 'pzuraq' }],
+  // 30
+  'prioritizing-performance-and-the-future-of-the-terminal-with-zach-lloyd': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' },
+    { id: 'zachlloyd' }
+  ],
+  // 29
+  'setting-standards-community-lifelines-and-the-beauty-of-open-source-with-jen-weber':
+    [{ id: 'robbiethewagner' }, { id: 'chuckcarpenter' }, { id: 'jwwweber' }],
+  // 28
+  'transitioning-to-tech-and-writing-what-you-know-with-kara-luton': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' },
+    { id: 'karaluton' }
+  ],
+  // 27
+  'alternatives-to-relay-the-graphql-stack-and-adulthood-with-charles-lowell-and-taras-mankovski':
+    [
+      { id: 'robbiethewagner' },
+      { id: 'chuckcarpenter' },
+      { id: 'cowboyd' },
+      { id: 'tarasm' }
+    ],
+  // 26
+  'machine-learning-in-javascript-remix-plus-netlify-and-why-dx-engineers-matter-with-charlie-gerard':
+    [
+      { id: 'robbiethewagner' },
+      { id: 'chuckcarpenter' },
+      { id: 'devdevcharlie' }
+    ],
+  // 25
+  'creating-codepen-tackling-tailwind-and-keeping-it-simple-with-chris-coyier':
+    [
+      { id: 'robbiethewagner' },
+      { id: 'chuckcarpenter' },
+      { id: 'chriscoyier' }
+    ],
+  // 24
+  'runspired-vs-chris-manson-on-solving-the-number-one-open-source-maintainer-dilemma':
+    [
+      { id: 'robbiethewagner' },
+      { id: 'chuckcarpenter' },
+      { id: 'runspired' },
+      { id: 'mansona' }
+    ],
+  // 23
+  'work-life-balance-react-and-why-accessibility-is-everything-with-melanie-sumner':
+    [
+      { id: 'robbiethewagner' },
+      { id: 'chuckcarpenter' },
+      { id: 'melaniersumner' }
+    ],
+  // 22
+  'astro-dashboards-nft-memberships-and-a-tv-roundup': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' }
+  ],
+  // 21
+  'the-right-way-to-nft-blockchain-and-making-your-mark-in-the-digital-marketplace-with-juan-palomino':
+    [
+      { id: 'robbiethewagner' },
+      { id: 'chuckcarpenter' },
+      { id: 'juanforthemoney' }
+    ],
+  // 20
+  'discovering-ember-adopting-orbit-and-unlocking-optimization-with-chris-thoburn-runspired':
+    [{ id: 'robbiethewagner' }, { id: 'chuckcarpenter' }, { id: 'runspired' }],
+  // 19
+  'decentralized-gaming-intellij-twitch-and-the-shortcomings-of-modern-vr-with-rob-cary':
+    [{ id: 'robbiethewagner' }, { id: 'chuckcarpenter' }, { id: 'r0bc4ry' }],
+  // 18
+  'chucks-origin-story-career-pivots-and-learning-to-love-ember': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' }
+  ],
+  // 17
+  'robbies-origin-story-learning-to-code-learning-to-hire-and-taking-the-entrepreneurial-leap':
+    [{ id: 'robbiethewagner' }, { id: 'chuckcarpenter' }],
+  // 16
+  'the-beauty-of-remix-falling-for-tailwind-and-why-nfts-are-a-scam-with-kent-c-dodds':
+    [{ id: 'robbiethewagner' }, { id: 'chuckcarpenter' }, { id: 'kentcdodds' }],
+  // 15
+  'nextjs-12-react-vs-svelte-and-the-future-of-frameworks-with-wes-bos': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' },
+    { id: 'wesbos' }
+  ],
+  // 14
+  'ember-vs-react-jamstack-and-holes-in-the-hiring-process-with-chris-manson': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' },
+    { id: 'mansona' }
+  ],
+  // 13
+  'redwoodjs-developer-experience-and-developing-for-scale-with-tom-preston-werner':
+    [{ id: 'robbiethewagner' }, { id: 'chuckcarpenter' }, { id: 'mojombo' }],
+  // 12
+  'boss-hog-magellans-atlantic-recaptcha-graphql-nfts-crypto': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' }
+  ],
+  // 11
+  'four-roses-elixir-flutter-and-whatnot-w-sundi-myint': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' },
+    { id: 'sundimyint' }
+  ],
+  // 10
+  'hughes-belle-of-bedford-ember-and-whatnot-w-robert-jackson-rwjblue': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' },
+    { id: 'rwjblue' }
+  ],
+  // 9
+  'uncle-nearest-1856-jsonapi-vs-graphql-traveling-mexico-and-middleburg': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' }
+  ],
+  // 8
+  'old-elk-nfts-crypto-tech-tangents': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' }
+  ],
+  // 7
+  'wild-turkey-kentucky-spirit-emberconf-nextjs-porsche-vs-mustang': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' }
+  ],
+  // 6
+  'basil-haydens-dark-rye-devops-arcades-and-whatnot': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' }
+  ],
+  // 5
+  'kamiki-whisky-emberglimmer-updates-and-whatnot-w-chris-garrett-pzuraq': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' },
+    { id: 'pzuraq' }
+  ],
+  // 4
+  'hudson-short-stack-front-end-frameworks-italia': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' }
+  ],
+  // 3
+  'rabbit-hole-dareringer-serverless-cryptocurrency': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' }
+  ],
+  // 2
+  'peerless-rye-monorepos-super-bowl-lv': [
+    { id: 'robbiethewagner' },
+    { id: 'chuckcarpenter' }
+  ],
+  // 1
+  'hello-world': [{ id: 'robbiethewagner' }, { id: 'chuckcarpenter' }]
 } as { [key: string]: Array<{ id: PersonId; host?: boolean }> };
