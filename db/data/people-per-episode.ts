@@ -13,6 +13,7 @@ export default {
     { id: 'jlengstorf' },
     { id: 'kentcdodds' },
     { id: 'tannerlinsley' },
+    { id: 'ryanvogel' },
     { id: 'francescociull4' }
   ],
   // 247
@@ -194,7 +195,7 @@ export default {
   'rust-is-overrated-w-naman-goel': [
     { id: 'robbiethewagner' },
     { id: 'argyleink' },
-    { id: 'namangoel' }
+    { id: 'naman34' }
   ],
   // 214
   'npm-worms-rubygems-coups-trust-issues-in-open-source': [
