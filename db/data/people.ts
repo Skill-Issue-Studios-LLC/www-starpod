@@ -1,11 +1,18 @@
 export const people = [
+  {
+    id: '_christinacodes',
+    name: 'Christina Martinez',
+    img: '_christinacodes.jpg'
+  },
   { id: 'aarondfrancis', name: 'Aaron Francis', img: 'aarondfrancis.jpg' },
   { id: 'adamrackis', name: 'Adam Rackis', img: 'adamrackis.jpg' },
   { id: 'adamstac', name: 'Adam Stacoviak', img: 'adamstac.jpg' },
+  { id: 'adamwathan', name: 'Adam Wathan', img: 'adamwathan.jpg' },
   { id: 'amerawhite2', name: 'Amera White', img: 'amerawhite2.jpg' },
   { id: 'argyleink', name: 'Adam Argyle', img: 'argyleink.jpg' },
   { id: 'bdougieyo', name: 'Brian Douglas', img: 'bdougieyo.jpg' },
   { id: 'bholmesdev', name: 'Ben Holmes', img: 'bholmesdev.jpg' },
+  { id: 'blackgirlbytes', name: 'Rizel Scarlett', img: 'blackgirlbytes.jpg' },
   {
     id: 'burgessdryan',
     name: 'Ryan Burgess',
@@ -21,16 +28,22 @@ export const people = [
     name: 'Carlo Piana',
     img: 'carlopiana.jpg'
   },
+  { id: 'cerchielucia', name: 'Lucia Cerchie' },
+  { id: 'chancancode', name: 'Godfrey Chan', img: 'chancancode.jpg' },
+  { id: 'chancethedev', name: 'Chance Strickland', img: 'chancethedev.jpg' },
+  { id: 'chasers', name: 'Chase Granberry', img: 'chasers.jpg' },
   {
     id: 'chriscoyier',
     name: 'Chris Coyier',
     img: 'chriscoyier.jpg'
   },
+  { id: 'chriskrycho', name: 'Chris Krycho', img: 'chriskrycho.jpg' },
   {
     id: 'chuckcarpenter',
     name: 'Charles William Carpenter III',
     img: 'chuckcarpenter.jpg'
   },
+  { id: 'cowboyd', name: 'Charles Lowell', img: 'cowboyd.jpg' },
   {
     id: 'dabeeeenster',
     name: 'Ben Rometsch',
@@ -41,6 +54,7 @@ export const people = [
     name: 'Damian Edwards',
     img: 'damianedwards.jpg'
   },
+  { id: 'danielcroe', name: 'Daniel Roe', img: 'danielcroe.jpg' },
   {
     id: 'dantelex',
     name: 'Dante Lex',
@@ -71,6 +85,9 @@ export const people = [
     name: 'Dan Blumberg',
     img: 'dblums.jpg'
   },
+  { id: 'devdevcharlie', name: 'Charlie Gerard', img: 'devdevcharlie.jpg' },
+  { id: 'dgeb', name: 'Dan Gebhardt', img: 'dgeb.jpg' },
+  { id: 'diacritica', name: 'Pablo Ruiz-Múzquiz', img: 'diacritica.jpg' },
   {
     id: 'diegogonzalez',
     name: 'Diego Gonzalez',
@@ -81,6 +98,8 @@ export const people = [
     name: 'Danny Thompson',
     img: 'dthompsondev.jpg'
   },
+  { id: 'eaf4', name: 'Ed Faulkner', img: 'eaf4.jpg' },
+  { id: 'emmycacao', name: 'Emmy Cao', img: 'emmycacao.jpg' },
   {
     id: 'endingwithali',
     name: 'Ali Diamond',
@@ -91,15 +110,28 @@ export const people = [
     name: 'Taylor Poindexter',
     img: 'engineering_bae.jpg'
   },
+  { id: 'ericwbailey', name: 'Eric Bailey', img: 'ericwbailey.jpg' },
   {
     id: 'esthor',
     name: 'Erik Thorelli',
     img: 'esthor.jpg'
   },
   {
+    id: 'francescociull4',
+    name: 'Francesco Ciulla',
+    img: 'francescociull4.jpg'
+  },
+  { id: 'fredkschott', name: 'Fred K. Schott', img: 'fredkschott.jpg' },
+  {
     id: 'henrihelvetica',
     name: 'Henri Helvetica',
     img: 'henrihelvetica.jpg'
+  },
+  { id: 'heyamberhinds', name: 'Amber Hinds', img: 'heyamberhinds.jpg' },
+  {
+    id: 'hipstersmoothie',
+    name: 'Andrew Lisowski',
+    img: 'hipstersmoothie.jpg'
   },
   {
     id: 'hkrackdev',
@@ -111,11 +143,17 @@ export const people = [
     name: 'Carson Gross',
     img: 'htmx_org.jpg'
   },
+  { id: 'jackrhysider', name: 'Jack Rhysider', img: 'jackrhysider.jpg' },
+  { id: 'jamesmikrut', name: 'James Mikrut', img: 'jamesmikrut.jpg' },
   {
     id: 'jamesqquick',
     name: 'James Q Quick',
     img: 'jamesqquick.jpg'
   },
+  { id: 'jamscdavis', name: 'James C. Davis', img: 'jamscdavis.jpg' },
+  { id: 'jaredgalanis', name: 'Jared Galanis', img: 'jaredgalanis.jpg' },
+  { id: 'jarredsumner', name: 'Jarred Sumner', img: 'jarredsumner.jpg' },
+  { id: 'jcreamer898', name: 'Jonathan Creamer', img: 'jcreamer898.jpg' },
   {
     id: 'jeffpcma',
     name: 'Jeff Cronstrom',
@@ -131,6 +169,8 @@ export const people = [
     name: 'Jerod Santo',
     img: 'jerodsanto.jpg'
   },
+  { id: 'jh3yy', name: 'Jhey Tompkins', img: 'jh3yy.jpg' },
+  { id: 'jherr', name: 'Jack Herrington', img: 'jherr.jpg' },
   {
     id: 'jlengstorf',
     name: 'Jason Lengstorf',
@@ -146,6 +186,13 @@ export const people = [
     name: 'Josh Cirre',
     img: 'joshcirre.jpg'
   },
+  { id: 'joshcollinsworth', name: 'Josh Collinsworth' },
+  { id: 'joshuakgoldberg', name: 'Josh Goldberg', img: 'joshuakgoldberg.jpg' },
+  { id: 'juanforthemoney', name: 'Juan Palomino' },
+  { id: 'jutanium', name: 'Dan Jutan' },
+  { id: 'jwwweber', name: 'Jen Weber', img: 'jwwweber.jpg' },
+  { id: 'karaluton', name: 'Kara Luton', img: 'karaluton.jpg' },
+  { id: 'kateholterhoff', name: 'Kate Holterhoff', img: 'kateholterhoff.jpg' },
   {
     id: 'ken_wheeler',
     name: 'Ken Wheeler',
@@ -156,6 +203,7 @@ export const people = [
     name: 'Kendall Miller',
     img: 'kendallmiller.jpg'
   },
+  { id: 'kentcdodds', name: 'Kent C. Dodds', img: 'kentcdodds.jpg' },
   {
     id: 'kevinjpowell',
     name: 'Kevin Powell',
@@ -171,6 +219,7 @@ export const people = [
     name: 'Kelly Vaughn',
     img: 'kvlly.jpg'
   },
+  { id: 'ladyleet', name: 'Tracy Lee', img: 'ladyleet.jpg' },
   {
     id: 'leonnoel',
     name: 'Leon Noel',
@@ -181,6 +230,7 @@ export const people = [
     name: 'Madison Kanna',
     img: 'madisonkanna.jpg'
   },
+  { id: 'maevyn.codes', name: 'Kristen Garrett', img: 'maevyn.codes.jpg' },
   {
     id: 'malware_yml',
     name: 'Mal',
@@ -191,6 +241,9 @@ export const people = [
     name: 'Chris Manson',
     img: 'mansona.jpg'
   },
+  { id: 'mattjohnson', name: 'Matt Johnson' },
+  { id: 'mattpocockuk', name: 'Matt Pocock', img: 'mattpocockuk.jpg' },
+  { id: 'melaniersumner', name: 'Melanie Sumner' },
   {
     id: 'michellebakels',
     name: 'Michelle Bakels',
@@ -200,15 +253,22 @@ export const people = [
     id: 'mnagdi',
     name: 'Michael Nagdi'
   },
+  { id: 'mojombo', name: 'Tom Preston-Werner', img: 'mojombo.jpg' },
+  { id: 'mxcl', name: 'Max Howell', img: 'mxcl.jpg' },
+  { id: 'n_moore', name: 'Nate Moore', img: 'n_moore.jpg' },
+  { id: 'naman34', name: 'Naman Goel', img: 'naman34.jpg' },
+  { id: 'nathansobo', name: 'Nathan Sobo', img: 'nathansobo.jpg' },
   {
     id: 'nickytonline',
     name: 'Nick Taylor',
     img: 'nickytonline.jpg'
   },
+  { id: 'nnennahacks', name: 'Nnenna Ndukwe', img: 'nnennahacks.jpg' },
   {
     id: 'ntonchev',
     name: 'Nas Tonchev'
   },
+  { id: 'nullvoxpopuli', name: 'Preston Sego', img: 'nullvoxpopuli.jpg' },
   {
     id: 'nvenditto',
     name: 'Natalia Venditto',
@@ -219,6 +279,9 @@ export const people = [
     name: 'Philip Winston',
     img: 'pbwinston.jpg'
   },
+  { id: 'pzuraq', name: 'Chris Garrett' },
+  { id: 'r0bc4ry', name: 'Rob Cary' },
+  { id: 'rasmic', name: 'Michael Shimeles', img: 'rasmic.jpg' },
   {
     id: 'rauchg',
     name: 'Guillermo Rauch',
@@ -249,11 +312,17 @@ export const people = [
     name: 'Roxy Rodbeck',
     img: 'roxanacodes.jpg'
   },
+  { id: 'runspired', name: 'Chris Thoburn' },
   {
     id: 'rwjblue',
     name: 'Robert Jackson',
     img: 'rwjblue.jpg'
   },
+  { id: 'ryancarniato', name: 'Ryan Carniato', img: 'ryancarniato.jpg' },
+  { id: 'ryanvogel', name: 'Ryan Vogel', img: 'ryanvogel.jpg' },
+  { id: 'sarah_edo', name: 'Sarah Drasner', img: 'sarah_edo.jpg' },
+  { id: 'scopicengineer', name: 'Crystal Preston-Watson' },
+  { id: 'sethwebster', name: 'Seth Webster', img: 'sethwebster.jpg' },
   {
     id: 'shaundai',
     name: 'Shaundai Person',
@@ -264,10 +333,21 @@ export const people = [
     name: 'Shruti Kapoor',
     img: 'shrutikapoor08.jpg'
   },
+  { id: 'shshaw', name: 'Stephen Shaw', img: 'shshaw.jpg' },
+  { id: 'steady5063', name: 'Mark Steadman', img: 'steady5063.jpg' },
+  { id: 'stolinski', name: 'Scott Tolinski', img: 'stolinski.jpg' },
+  { id: 'sundikhin', name: 'Sundi Myint', img: 'sundikhin.jpg' },
+  { id: 'tannerlinsley', name: 'Tanner Linsley', img: 'tannerlinsley.jpg' },
+  { id: 'tarasm', name: 'Taras Mankovski', img: 'tarasm.jpg' },
   {
     id: 'tasonjorres',
     name: 'Jason Torres',
     img: 'tasonjorres.jpg'
+  },
+  {
+    id: 'tdesseyn',
+    name: 'Taylor Desseyn',
+    img: 'tdesseyn.jpg'
   },
   {
     id: 'techgirl1908',
@@ -280,9 +360,9 @@ export const people = [
     img: 'techsavvytravvy.jpg'
   },
   {
-    id: 'tdesseyn',
-    name: 'Taylor Desseyn',
-    img: 'tdesseyn.jpg'
+    id: 'thdxr',
+    name: 'Dax Raad',
+    img: 'thdxr.jpg'
   },
   {
     id: 'theaprilyoho',
@@ -293,11 +373,6 @@ export const people = [
     id: 'theclarksell',
     name: 'Clark Sell',
     img: 'theclarksell.jpg'
-  },
-  {
-    id: 'thdxr',
-    name: 'Dax Raad',
-    img: 'thdxr.jpg'
   },
   {
     id: 'themarcba',
@@ -320,12 +395,17 @@ export const people = [
     name: 'Typecraft',
     img: 'typecraft_dev.jpg'
   },
+  { id: 'una', name: 'Una Kravets', img: 'una.jpg' },
+  { id: 'uniqname', name: 'Cory Brown' },
   { id: 'wagslane', name: 'Lane Wagner', img: 'wagslane.jpg' },
   { id: 'wattenberger', name: 'Amelia Wattenberger', img: 'wattenberger.jpg' },
+  { id: 'welchcanavan', name: 'Welch Canavan' },
   { id: 'wesbos', name: 'Wes Bos', img: 'wesbos.jpg' },
   { id: 'willjohnsonio', name: 'Will Johnson', img: 'willjohnsonio.jpg' },
+  { id: 'yoavabrahami', name: 'Yoav Abrahami', img: 'yoavabrahami.jpg' },
   { id: 'zachlloyd', name: 'Zach Lloyd', img: 'zachlloyd.jpg' },
-  { id: 'zeeg', name: 'David Cramer', img: 'zeeg.jpg' }
+  { id: 'zeeg', name: 'David Cramer', img: 'zeeg.jpg' },
+  { id: 'zephraph', name: 'Justin Bennett', img: 'zephraph.jpg' }
 ] as const;
 
 export default people;
