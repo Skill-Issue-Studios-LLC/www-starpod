@@ -1342,7 +1342,7 @@ export default {
   'four-roses-elixir-flutter-and-whatnot-w-sundi-myint': [
     { id: 'robbiethewagner' },
     { id: 'chuckcarpenter' },
-    { id: 'sundimyint' }
+    { id: 'sundikhin' }
   ],
   // 10
   'hughes-belle-of-bedford-ember-and-whatnot-w-robert-jackson-rwjblue': [

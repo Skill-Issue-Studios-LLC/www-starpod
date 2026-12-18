@@ -336,7 +336,7 @@ export const people = [
   { id: 'shshaw', name: 'Stephen Shaw', img: 'shshaw.jpg' },
   { id: 'steady5063', name: 'Mark Steadman', img: 'steady5063.jpg' },
   { id: 'stolinski', name: 'Scott Tolinski', img: 'stolinski.jpg' },
-  { id: 'sundimyint', name: 'Sundi Myint' },
+  { id: 'sundikhin', name: 'Sundi Myint', img: 'sundikhin.jpg' },
   { id: 'tannerlinsley', name: 'Tanner Linsley', img: 'tannerlinsley.jpg' },
   { id: 'tarasm', name: 'Taras Mankovski', img: 'tarasm.jpg' },
   {
