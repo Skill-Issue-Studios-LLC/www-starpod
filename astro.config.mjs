@@ -22,7 +22,7 @@ export default defineConfig({
       ],
       // Vercel serves only these widths and snaps any other request to the
       // nearest, so a srcset can't be finer than this list.
-      sizes: [160, 320, 640, 960, 1280, 1920]
+      sizes: [160, 320, 480, 640, 960, 1280, 1920]
     },
     webAnalytics: {
       enabled: true
