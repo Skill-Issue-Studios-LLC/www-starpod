@@ -182,7 +182,7 @@ export const partners: Array<Partner> = [
     img: 'denver-and-liely.svg',
     url: 'https://us.denverandliely.com?sca_ref=11380845.Q6g3OQSQfE33QcHH',
     blurb:
-      'Hand-blown, lead-free crystal drinking vessels from Australia, built to get the most out of a good pour.'
+      'Hand-blown, lead-free crystal drinking vessels from Australia, built to get the most out of a good pour. 20% off with code WWW20.'
   },
   {
     id: 'code-rabbit',
