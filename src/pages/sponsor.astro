@@ -138,9 +138,9 @@ const lowestPrice = adPackages
   .map((pkg) => pkg.price)
   .sort((a, b) => dollars(a) - dollars(b))[0];
 
-// The condensed uppercase display voice every Starpod title speaks in.
+// The display voice every Starpod title speaks in.
 const display =
-  'm-0 font-display leading-none font-extrabold tracking-snug text-balance uppercase [font-stretch:72%]';
+  'm-0 font-display leading-none font-semibold tracking-snug text-balance';
 
 // Polar product ids, read by literal name: Vite inlines a private env var
 // only where `import.meta.env.NAME` is spelled out, so a computed lookup
@@ -181,7 +181,7 @@ const productIds: Record<string, string | undefined> = {
 
       <div>
         <h1
-          class={`${display} max-w-headline text-[clamp(2.25rem,1.4rem+3vw,4rem)] text-ink`}
+          class={`${display} max-w-headline text-[clamp(2.4rem,1.5rem+3.2vw,4.25rem)] text-ink`}
           id="gr-title"
         >
           This is what sponsoring us actually looks like.
@@ -325,7 +325,7 @@ const productIds: Record<string, string | undefined> = {
             <div class="ep-reveal grid gap-x-8 gap-y-1 border-b border-line py-5 sm:grid-cols-[11rem_1fr] sm:items-baseline">
               <dt class="sr-only">{stat.label}</dt>
               <dd
-                class={`${display} text-[clamp(2.25rem,1.8rem+1.6vw,3rem)] text-ink tabular-nums`}
+                class={`${display} text-[clamp(2.25rem,1.8rem+1.6vw,3rem)] text-ink proportional-nums`}
               >
                 {stat.value}
               </dd>
@@ -528,11 +528,9 @@ const productIds: Record<string, string | undefined> = {
   .gr-stat-value {
     font-family: var(--font-display);
     font-size: clamp(1.75rem, 1.4rem + 1.2vw, 2.5rem);
-    font-weight: var(--font-weight-extrabold);
-    font-stretch: 72%;
+    font-weight: var(--font-weight-semibold);
     line-height: var(--leading-none);
-    font-variant-numeric: tabular-nums;
-    text-transform: uppercase;
+    font-variant-numeric: proportional-nums;
   }
 
   .gr-stat-label {
