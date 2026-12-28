@@ -27,7 +27,15 @@ function scoreForCollection(slug: string, text: string): number {
   return scoreTopicRelevance(text, rule.keywords);
 }
 
-export async function getComputedCollections() {
+let computed: ReturnType<typeof computeCollections> | undefined;
+
+/** Every page of a build shares one reading of the transcripts. */
+export function getComputedCollections() {
+  // The dev server reads them again, so an edited transcript counts.
+  return import.meta.env.DEV ? computeCollections() : (computed ??= computeCollections());
+}
+
+async function computeCollections() {
   const allEpisodes = await getAllEpisodes();
 
   // Map episode number -> episode data (only numeric episode numbers have transcripts)
