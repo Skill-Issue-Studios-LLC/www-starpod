@@ -41,8 +41,9 @@ API) and brings its own Preact, sitemap, Tailwind, and font setup. Options used
 here:
 
 - `cast: tursoCast()` — per-episode guests/sponsors from Turso via Drizzle,
-  from the `@starpod/turso` package. If the database can't be read, the build
-  only warns and the site ships without guests and sponsors.
+  from the `@starpod/turso` package. If the database can't be read, the
+  build fails. With `ASTRO_DB_REMOTE_URL` unset it only warns, and people come
+  from the feed alone.
 - `links` — the Collections/Store/Sponsor nav links.
 - `customCss` — `src/styles/custom.css` loads after the package styles.
 

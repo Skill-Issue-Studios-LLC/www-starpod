@@ -11,7 +11,7 @@ const episode1 = {
 
 const episode2 = {
   title:
-    'FEHH x WWW: AI, VR, and the Future of Web Development - Whiskey Web and Whatnot - Episode Bonus',
+    'FEHH x WWW: AI, VR, and the Future of Web Development - Whiskey Web and Whatnot - Bonus episode',
   description:
     /^In this crossover episode, Chuck and Robbie join Jem Young and Ryan Burgess from/,
   image:
