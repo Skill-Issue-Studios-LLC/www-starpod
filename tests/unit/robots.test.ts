@@ -29,11 +29,11 @@ describe('Robots.txt', () => {
       expect(robotsTxt).toContain('/episodes-index.html.md');
     });
 
-    it('should describe available content types', () => {
-      expect(robotsTxt).toContain('Podcast metadata');
-      expect(robotsTxt).toContain('Episode information');
-      expect(robotsTxt).toContain('Full transcripts');
-      expect(robotsTxt).toContain('Guest information');
+    it('should say what each resource has and how to cite an episode', () => {
+      expect(robotsTxt).toContain("Every episode's show notes in one file");
+      expect(robotsTxt).toContain('/people.html.md');
+      expect(robotsTxt).toContain('when it has one, its transcript');
+      expect(robotsTxt).toContain('?t=754 opens it at 12:34');
     });
 
     it('should include encouraging closing message', () => {

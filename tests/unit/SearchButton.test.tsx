@@ -11,9 +11,7 @@ describe('SearchButton', () => {
   it('renders the rail search with its shortcut', () => {
     render(<SearchButton />);
 
-    const button = screen.getByRole('button');
-    expect(button).toHaveAttribute('aria-label', 'Search episodes (⌘K)');
-    expect(screen.getByText('Search episodes')).toBeInTheDocument();
+    const button = screen.getByRole('button', { name: 'Search episodes' });
     expect(screen.getByText('⌘K')).toBeInTheDocument();
     // The palette grows out of whichever trigger is on screen.
     expect(button).toHaveAttribute('data-search-trigger');

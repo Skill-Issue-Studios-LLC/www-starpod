@@ -21,8 +21,8 @@ importers:
         specifier: ^0.5.0
         version: 0.5.0(astro@7.4.14(@astrojs/markdown-remark@7.4.0)(@types/node@24.12.4)(@vercel/functions@3.12.1(ws@8.23.4))(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.22.4)(yaml@2.9.1))
       '@starpod/turso':
-        specifier: ^1.0.1
-        version: 1.0.1(starpod@3.2.0(@astrojs/preact@6.1.6(@babel/core@7.29.7)(preact@10.29.2)(rollup@4.60.4)(vite@8.4.1(@types/node@24.12.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.22.4)(yaml@2.9.1)))(astro@7.4.14(@astrojs/markdown-remark@7.4.0)(@types/node@24.12.4)(@vercel/functions@3.12.1(ws@8.23.4))(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.22.4)(yaml@2.9.1))(preact@10.29.2)(react@19.0.0)(typescript@5.9.3)(vite@8.4.1(@types/node@24.12.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.22.4)(yaml@2.9.1)))
+        specifier: ^2.0.0
+        version: 2.0.0(starpod@4.1.0(@astrojs/preact@6.1.6(@babel/core@7.29.7)(preact@10.29.2)(rollup@4.60.4)(vite@8.4.1(@types/node@24.12.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.22.4)(yaml@2.9.1)))(astro@7.4.14(@astrojs/markdown-remark@7.4.0)(@types/node@24.12.4)(@vercel/functions@3.12.1(ws@8.23.4))(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.22.4)(yaml@2.9.1))(preact@10.29.2)(react@19.0.0)(typescript@5.9.3)(vite@8.4.1(@types/node@24.12.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.22.4)(yaml@2.9.1)))
       astro:
         specifier: 7.4.14
         version: 7.4.14(@astrojs/markdown-remark@7.4.0)(@types/node@24.12.4)(@vercel/functions@3.12.1(ws@8.23.4))(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.22.4)(yaml@2.9.1)
@@ -39,8 +39,8 @@ importers:
         specifier: ^2.1.1
         version: 2.1.1
       starpod:
-        specifier: ^3.2.0
-        version: 3.2.0(@astrojs/preact@6.1.6(@babel/core@7.29.7)(preact@10.29.2)(rollup@4.60.4)(vite@8.4.1(@types/node@24.12.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.22.4)(yaml@2.9.1)))(astro@7.4.14(@astrojs/markdown-remark@7.4.0)(@types/node@24.12.4)(@vercel/functions@3.12.1(ws@8.23.4))(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.22.4)(yaml@2.9.1))(preact@10.29.2)(react@19.0.0)(typescript@5.9.3)(vite@8.4.1(@types/node@24.12.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.22.4)(yaml@2.9.1))
+        specifier: ^4.1.0
+        version: 4.1.0(@astrojs/preact@6.1.6(@babel/core@7.29.7)(preact@10.29.2)(rollup@4.60.4)(vite@8.4.1(@types/node@24.12.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.22.4)(yaml@2.9.1)))(astro@7.4.14(@astrojs/markdown-remark@7.4.0)(@types/node@24.12.4)(@vercel/functions@3.12.1(ws@8.23.4))(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.22.4)(yaml@2.9.1))(preact@10.29.2)(react@19.0.0)(typescript@5.9.3)(vite@8.4.1(@types/node@24.12.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.22.4)(yaml@2.9.1))
       valibot:
         specifier: ^1.4.1
         version: 1.4.1(typescript@5.9.3)
@@ -2042,11 +2042,11 @@ packages:
   '@standard-schema/spec@1.1.0':
     resolution: {integrity: sha512-l2aFy5jALhniG5HgqrD6jXLi/rUWrKvqN/qJx6yoJsgKhblVd+iqqU4RCXavm/jPityDo5TCvKMnpjKnOriy0w==}
 
-  '@starpod/turso@1.0.1':
-    resolution: {integrity: sha512-u64r1trV8ycxJUeUpsaz5eZQ0inOMTZ/SSGve+pxoFH+wyUdvs+AG0Xy9T79Prpl5ZPDacrnjxY7Kh6C2HfEjQ==}
+  '@starpod/turso@2.0.0':
+    resolution: {integrity: sha512-q9PQnipLtPF487oDclcXhHf1RhEV4fvvChYTqNyTCm9Mtlgs0Lj7ucW6F/Xi2lnMqFiyGWyWIFhqVx/FBdW0wA==}
     engines: {node: ^22.23.4}
     peerDependencies:
-      starpod: ^3.2.0
+      starpod: ^4.0.0
 
   '@tailwindcss/forms@0.5.11':
     resolution: {integrity: sha512-h9wegbZDPurxG22xZSoWtdzc41/OlNEUQERNqI/0fOwa2aVlWGu7C35E/x6LDyD3lgtztFSSjKZyuVM0hxhbgA==}
@@ -2783,6 +2783,9 @@ packages:
     resolution: {integrity: sha512-euIQENZg6x8mj3fO6o9+fOW8MimUI4PpD/fZBhJfeioZVy9TUpM4UY7KjQNVZFlqwJ0UdzRDzkycB997HEq1BQ==}
     engines: {node: '>=20'}
 
+  dayjs@1.11.23:
+    resolution: {integrity: sha512-QDTCU0M0MxR3hQfnlDJfwekQiaanm1ubOD231u73WBckQ/fsamwRLiE2GBz6D3a/xF1NgfiDLJjXBa1hYOYTtQ==}
+
   debug@4.4.3:
     resolution: {integrity: sha512-RGwwWnwQvkVfavKVt22FGLw+xYSdzARwm0ru6DhTVA3umU5hZc28V3kO4stgYryrTlLpuvgI9GiijltAjNbcqA==}
     engines: {node: '>=6.0'}
@@ -2859,15 +2862,31 @@ packages:
   dom-serializer@2.0.0:
     resolution: {integrity: sha512-wIkAryiqt/nV5EQKqQpo3SToSOV9J0DnbJqwK7Wv/Trc92zIAYZ4FlMu+JPFW1DfGFt81ZTCGgDEabffXeLyJg==}
 
+  dom-serializer@3.2.0:
+    resolution: {integrity: sha512-qSwy2wBIDAEcElArdIvo2TIarfWJuyKrtmNFPQ43l3ADeEdvXxTcmjFKb+Xw+1ryolATMQLCsecVnypTnFeHKg==}
+    engines: {node: '>=20.19.0'}
+
   domelementtype@2.3.0:
     resolution: {integrity: sha512-OLETBj6w0OsagBwdXnPdN0cnMfF9opN69co+7ZrbfPGrdpPVNBUj02spi6B1N7wChLQiPn4CSH/zJvXw56gmHw==}
+
+  domelementtype@3.0.0:
+    resolution: {integrity: sha512-umCQid3jKbDmVjx8jGaW7uUykm4DEUeyV21hPxNMo2nV955DhUThwqyOIDtreepP31hl84X7G5U9ZfsWvIB3Pg==}
+    engines: {node: '>=20.19.0'}
 
   domhandler@5.0.3:
     resolution: {integrity: sha512-cgwlv/1iFQiFnU96XXgROh8xTeetsnJiDsTc7TYCLFd9+/WNkIqPTxiM/8pSd8VIrhXGTf1Ny1q1hquVqDJB5w==}
     engines: {node: '>= 4'}
 
+  domhandler@6.0.2:
+    resolution: {integrity: sha512-eLQaAZDHls4c867VNc6AVLVJA7gHrfPZ3luDgMcAMTcvIMKgurOc3C9RXK9iSIbpx++4S935zfbKklHRxu2YFQ==}
+    engines: {node: '>=20.19.0'}
+
   domutils@3.2.2:
     resolution: {integrity: sha512-6kZKyUajlDuqlHKVX1w7gyslj9MPIXzIFiz/rGu35uC1wMi+kMhQwGhl4lt9unC9Vb9INnY9Z3/ZA3+FhASLaw==}
+
+  domutils@4.2.0:
+    resolution: {integrity: sha512-Qn7nF7AvLmxdpows1a5QaFqXUxmOBalMx6zi/ieaDaef+ogJ/TCFxudPAdZSZEOVtGB19uDzwGqjNXfL9QObWg==}
+    engines: {node: '>=20.19.0'}
 
   dotenv@17.4.2:
     resolution: {integrity: sha512-nI4U3TottKAcAD9LLud4Cb7b2QztQMUEfHbvhTH09bqXTxnSie8WnjPALV/WMCrJZ6UV/qHJ6L03OqO3LcdYZw==}
@@ -3429,6 +3448,10 @@ packages:
   html-void-elements@3.0.0:
     resolution: {integrity: sha512-bEqo66MRXsUGxWHV5IP0PUiAWwoEjba4VCzg0LjFJBpchPaTfyfCKTG6bc5F8ucKec3q5y6qOdGyYTSBEvhCrg==}
 
+  htmlparser2@12.0.0:
+    resolution: {integrity: sha512-Tz7u1i95/g2x2jz81+x0FBVhBhY5aRTvD3tXXdFaljuNdzDLJ8UGNRrTcj2cgQvAg3iW/h77Fz15nLW0L0CrZw==}
+    engines: {node: '>=20.19.0'}
+
   htmlparser2@8.0.2:
     resolution: {integrity: sha512-GYdjWKDkbRLkZ5geuHs5NY1puJ+PXwP7+fHPRz06Eirsb9ugf6d8kkXav6ADhcODhFFPMIXyxkxSuMf3D6NCFA==}
 
@@ -3546,6 +3569,10 @@ packages:
     resolution: {integrity: sha512-+Pgi+vMuUNkJyExiMBt5IlFoMyKnr5zhJ4Uspz58WOhBF5QoIZkFyNHIbBAtHwzVAgk5RtndVNsDRN61/mmDqg==}
     engines: {node: '>=12'}
 
+  is-plain-object@5.1.0:
+    resolution: {integrity: sha512-bUi/yjmtKYcRVUtWRGr0UA6xEFh2I6zWUwMrUXB3s7bmYCaZ8a+0ZsTRkrawh/mzlSD1Y0Ph8bp/U+TvBpWDNw==}
+    engines: {node: '>=0.10.0'}
+
   is-potential-custom-element-name@1.0.1:
     resolution: {integrity: sha512-bCYeRA2rVibKZd+s2625gGnGF/t7DSqDs4dP7CrLA1m7jKWz6pps0LpYLJN8Q64HtmPKJ1hrN3nzPNKFEKOUiQ==}
 
@@ -3653,6 +3680,9 @@ packages:
 
   kolorist@1.8.0:
     resolution: {integrity: sha512-Y+60/zizpJ3HRH8DCss+q95yr6145JXZo46OTpFvDZWLfRCE4qChOyk1b26nMaNpfHHgxagk9dXT5OP0Tfe+dQ==}
+
+  launder@1.7.3:
+    resolution: {integrity: sha512-kE4KCI7mOKfeDxgKVX6UqQPvl23sh2cUNiLi6L/9pmUvYn7TzyjahFfzcVWKhasGk/qU93fXmUZCU0Bg3kYYWw==}
 
   leac@0.6.0:
     resolution: {integrity: sha512-y+SqErxb8h7nE/fiEX07jsbuhrpO9lL8eca7/Y1nuWV2moNlXhyd59iDGcRf6moVyDMbmTNzL40SUyrFU/yDpg==}
@@ -4506,6 +4536,10 @@ packages:
     resolution: {integrity: sha512-x/+Cz4YrimQxQccJf5mKEbIa1NzeCRNI5Ecl/ekmlYaampdNLPalVyIcCZNNH3MvmqBugV5TMYZXv0ljslUlaw==}
     engines: {node: '>= 0.4'}
 
+  sanitize-html@2.19.0:
+    resolution: {integrity: sha512-CUjy2wAlFkmPZ3R3oXDHBlKi6wRjvxnA8eb/uoU3Z78t3q+9MQfTS9EjcFZZ/J6ezHcP2ckGsngneYzCcwuh3Q==}
+    engines: {node: '>=22.12.0'}
+
   sass-formatter@0.7.9:
     resolution: {integrity: sha512-CWZ8XiSim+fJVG0cFLStwDvft1VI7uvXdCNJYXhDvowiv+DsbD1nXLiQ4zrE5UBvj5DWZJ93cwN0NX5PMsr1Pw==}
 
@@ -4659,8 +4693,8 @@ packages:
   standardwebhooks@1.0.0:
     resolution: {integrity: sha512-BbHGOQK9olHPMvQNHWul6MYlrRTAOKn03rOe4A8O3CLWhNf4YHBqq2HJKKC+sfqpxiBY52pNeesD6jIiLDz8jg==}
 
-  starpod@3.2.0:
-    resolution: {integrity: sha512-p8LBHXo9+gYKx6lcaLNVznepEuxDE1RFl49l+wrT653/Bz5uIad4rF5ZRNzdU1xCEI4gTFtPFmgA+IgzZsupVA==}
+  starpod@4.1.0:
+    resolution: {integrity: sha512-UX4rFjxheUZG+BV0v5KzmA036z7n4Q2DQlvoFS1sqGUiZs0Y86VEY7MGRYO84at2KAKseNk3t4kyL/kFd5RS+A==}
     engines: {node: ^22.23.4}
     hasBin: true
     peerDependencies:
@@ -7031,11 +7065,11 @@ snapshots:
 
   '@standard-schema/spec@1.1.0': {}
 
-  '@starpod/turso@1.0.1(starpod@3.2.0(@astrojs/preact@6.1.6(@babel/core@7.29.7)(preact@10.29.2)(rollup@4.60.4)(vite@8.4.1(@types/node@24.12.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.22.4)(yaml@2.9.1)))(astro@7.4.14(@astrojs/markdown-remark@7.4.0)(@types/node@24.12.4)(@vercel/functions@3.12.1(ws@8.23.4))(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.22.4)(yaml@2.9.1))(preact@10.29.2)(react@19.0.0)(typescript@5.9.3)(vite@8.4.1(@types/node@24.12.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.22.4)(yaml@2.9.1)))':
+  '@starpod/turso@2.0.0(starpod@4.1.0(@astrojs/preact@6.1.6(@babel/core@7.29.7)(preact@10.29.2)(rollup@4.60.4)(vite@8.4.1(@types/node@24.12.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.22.4)(yaml@2.9.1)))(astro@7.4.14(@astrojs/markdown-remark@7.4.0)(@types/node@24.12.4)(@vercel/functions@3.12.1(ws@8.23.4))(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.22.4)(yaml@2.9.1))(preact@10.29.2)(react@19.0.0)(typescript@5.9.3)(vite@8.4.1(@types/node@24.12.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.22.4)(yaml@2.9.1)))':
     dependencies:
       '@libsql/client': 0.17.4
       drizzle-orm: 0.45.2(@libsql/client@0.17.4)
-      starpod: 3.2.0(@astrojs/preact@6.1.6(@babel/core@7.29.7)(preact@10.29.2)(rollup@4.60.4)(vite@8.4.1(@types/node@24.12.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.22.4)(yaml@2.9.1)))(astro@7.4.14(@astrojs/markdown-remark@7.4.0)(@types/node@24.12.4)(@vercel/functions@3.12.1(ws@8.23.4))(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.22.4)(yaml@2.9.1))(preact@10.29.2)(react@19.0.0)(typescript@5.9.3)(vite@8.4.1(@types/node@24.12.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.22.4)(yaml@2.9.1))
+      starpod: 4.1.0(@astrojs/preact@6.1.6(@babel/core@7.29.7)(preact@10.29.2)(rollup@4.60.4)(vite@8.4.1(@types/node@24.12.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.22.4)(yaml@2.9.1)))(astro@7.4.14(@astrojs/markdown-remark@7.4.0)(@types/node@24.12.4)(@vercel/functions@3.12.1(ws@8.23.4))(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.22.4)(yaml@2.9.1))(preact@10.29.2)(react@19.0.0)(typescript@5.9.3)(vite@8.4.1(@types/node@24.12.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.22.4)(yaml@2.9.1))
     transitivePeerDependencies:
       - '@aws-sdk/client-rds-data'
       - '@cloudflare/workers-types'
@@ -7068,10 +7102,10 @@ snapshots:
       - sqlite3
       - utf-8-validate
 
-  '@tailwindcss/forms@0.5.11(tailwindcss@4.3.0)':
+  '@tailwindcss/forms@0.5.11(tailwindcss@4.3.5)':
     dependencies:
       mini-svg-data-uri: 1.4.4
-      tailwindcss: 4.3.0
+      tailwindcss: 4.3.5
 
   '@tailwindcss/node@4.3.5':
     dependencies:
@@ -7134,10 +7168,10 @@ snapshots:
       '@tailwindcss/oxide-win32-arm64-msvc': 4.3.5
       '@tailwindcss/oxide-win32-x64-msvc': 4.3.5
 
-  '@tailwindcss/typography@0.5.20(tailwindcss@4.3.0)':
+  '@tailwindcss/typography@0.5.20(tailwindcss@4.3.5)':
     dependencies:
       postcss-selector-parser: 6.0.10
-      tailwindcss: 4.3.0
+      tailwindcss: 4.3.5
 
   '@tailwindcss/vite@4.3.5(vite@8.4.1(@types/node@24.12.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.22.4)(yaml@2.9.1))':
     dependencies:
@@ -7879,6 +7913,8 @@ snapshots:
       whatwg-mimetype: 5.0.0
       whatwg-url: 15.1.0
 
+  dayjs@1.11.23: {}
+
   debug@4.4.3:
     dependencies:
       ms: 2.1.3
@@ -7956,17 +7992,35 @@ snapshots:
       domhandler: 5.0.3
       entities: 4.5.0
 
+  dom-serializer@3.2.0:
+    dependencies:
+      domelementtype: 3.0.0
+      domhandler: 6.0.2
+      entities: 9.0.0
+
   domelementtype@2.3.0: {}
+
+  domelementtype@3.0.0: {}
 
   domhandler@5.0.3:
     dependencies:
       domelementtype: 2.3.0
+
+  domhandler@6.0.2:
+    dependencies:
+      domelementtype: 3.0.0
 
   domutils@3.2.2:
     dependencies:
       dom-serializer: 2.0.0
       domelementtype: 2.3.0
       domhandler: 5.0.3
+
+  domutils@4.2.0:
+    dependencies:
+      dom-serializer: 3.2.0
+      domelementtype: 3.0.0
+      domhandler: 6.0.2
 
   dotenv@17.4.2: {}
 
@@ -8661,6 +8715,13 @@ snapshots:
 
   html-void-elements@3.0.0: {}
 
+  htmlparser2@12.0.0:
+    dependencies:
+      domelementtype: 3.0.0
+      domhandler: 6.0.2
+      domutils: 4.2.0
+      entities: 8.0.0
+
   htmlparser2@8.0.2:
     dependencies:
       domelementtype: 2.3.0
@@ -8773,6 +8834,8 @@ snapshots:
 
   is-plain-obj@4.1.0: {}
 
+  is-plain-object@5.1.0: {}
+
   is-potential-custom-element-name@1.0.1: {}
 
   is-regex@1.2.1:
@@ -8877,6 +8940,10 @@ snapshots:
   kleur@4.1.5: {}
 
   kolorist@1.8.0: {}
+
+  launder@1.7.3:
+    dependencies:
+      dayjs: 1.11.23
 
   leac@0.6.0: {}
 
@@ -10019,6 +10086,14 @@ snapshots:
       es-errors: 1.3.0
       is-regex: 1.2.1
 
+  sanitize-html@2.19.0:
+    dependencies:
+      escape-string-regexp: 4.0.0
+      htmlparser2: 12.0.0
+      is-plain-object: 5.1.0
+      launder: 1.7.3
+      postcss: 8.5.34
+
   sass-formatter@0.7.9:
     dependencies:
       suf-log: 2.5.3
@@ -10245,15 +10320,15 @@ snapshots:
       '@stablelib/base64': 1.0.1
       fast-sha256: 1.3.0
 
-  starpod@3.2.0(@astrojs/preact@6.1.6(@babel/core@7.29.7)(preact@10.29.2)(rollup@4.60.4)(vite@8.4.1(@types/node@24.12.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.22.4)(yaml@2.9.1)))(astro@7.4.14(@astrojs/markdown-remark@7.4.0)(@types/node@24.12.4)(@vercel/functions@3.12.1(ws@8.23.4))(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.22.4)(yaml@2.9.1))(preact@10.29.2)(react@19.0.0)(typescript@5.9.3)(vite@8.4.1(@types/node@24.12.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.22.4)(yaml@2.9.1)):
+  starpod@4.1.0(@astrojs/preact@6.1.6(@babel/core@7.29.7)(preact@10.29.2)(rollup@4.60.4)(vite@8.4.1(@types/node@24.12.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.22.4)(yaml@2.9.1)))(astro@7.4.14(@astrojs/markdown-remark@7.4.0)(@types/node@24.12.4)(@vercel/functions@3.12.1(ws@8.23.4))(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.22.4)(yaml@2.9.1))(preact@10.29.2)(react@19.0.0)(typescript@5.9.3)(vite@8.4.1(@types/node@24.12.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.22.4)(yaml@2.9.1)):
     dependencies:
       '@astrojs/markdown-remark': 7.4.0
       '@astrojs/preact': 6.1.6(@babel/core@7.29.7)(preact@10.29.2)(rollup@4.60.4)(vite@8.4.1(@types/node@24.12.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.22.4)(yaml@2.9.1))
       '@astrojs/sitemap': 3.7.8
       '@bryanguffey/astro-standard-site': 1.0.3(astro@7.4.14(@astrojs/markdown-remark@7.4.0)(@types/node@24.12.4)(@vercel/functions@3.12.1(ws@8.23.4))(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.22.4)(yaml@2.9.1))
       '@preact/signals': 2.12.0(preact@10.29.2)
-      '@tailwindcss/forms': 0.5.11(tailwindcss@4.3.0)
-      '@tailwindcss/typography': 0.5.20(tailwindcss@4.3.0)
+      '@tailwindcss/forms': 0.5.11(tailwindcss@4.3.5)
+      '@tailwindcss/typography': 0.5.20(tailwindcss@4.3.5)
       '@tailwindcss/vite': 4.3.5(vite@8.4.1(@types/node@24.12.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.22.4)(yaml@2.9.1))
       '@vercel/speed-insights': 1.3.1(react@19.0.0)
       anchored-auto-layout: 1.0.0
@@ -10265,8 +10340,9 @@ snapshots:
       pagefind: 1.6.0
       preact: 10.29.2
       prop-for-that: 0.7.12
+      sanitize-html: 2.19.0
       schema-dts: 1.1.5
-      tailwindcss: 4.3.0
+      tailwindcss: 4.3.5
       valibot: 1.4.1(typescript@5.9.3)
     transitivePeerDependencies:
       - '@sveltejs/kit'
